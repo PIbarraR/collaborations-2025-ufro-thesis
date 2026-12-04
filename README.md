@@ -1,37 +1,42 @@
-# Thesis: OBS Parameter Analysis
+# OBS Parameter Analysis — Clustering & Dimensionality Reduction Extension
 
-## Description
-This repository contains the development of the thesis "OBS Parameter Analysis" for the Mathematics Engineering degree at Universidad de La Frontera (Chile). The thesis is focused on the analysis of the OBS parameters based on [Parlogs-observations](https://huggingface.co/datasets/Paranal/parlogs-observations) dataset available at Hugging Face.
+## Project Extension (UFRO, 2026)
 
-* Student: Valentina Osses
-* Advisor: Andres Avila - UFRO
-* Co-Advisor: Juan Pablo Gil - ESO
+This repository is a fork and technical extension of the original thesis *"OBS Parameter Analysis"* (paranal-sw/collaborations-2025-ufro-thesis). Developed within the framework of the course Diseño de Proyecto en Ingeniería Matemática at Universidad de La Frontera (June – July 2026), this work focuses on improving the scientific data analysis pipeline of the [Parlogs-observations](https://huggingface.co/datasets/Paranal/parlogs-observations) dataset through:
+
+- *Dimensionality Reduction:* Implementation and tuning of *UMAP* (Uniform Manifold Approximation and Projection) to preserve local and global topological structures in high-dimensional observation logs.
+- *Density-Based Clustering:* Optimization of *HDBSCAN* clustering algorithms for robust pattern identification and noise handling.
+
+*Extension Authors:*
+- Matías Montecinos Maldonado (Universidad de La Frontera)
+- Pablo Ibarra Reyes (Universidad de La Frontera)
+
+---
+
+## Original Thesis Description
+
+The base repository contains the development of the thesis "OBS Parameter Analysis" for the Mathematical Engineering degree at Universidad de La Frontera (Chile), focused on analyzing OBS parameters from the ESO Paranal Observatory logs.
+
+- *Original Thesis Author:* Valentina Osses
+- *Advisor:* Andrés Ávila (UFRO)
+- *Co-Advisor:* Juan Pablo Gil (ESO)
 
 ## Repository Structure
 
-1. The directory **reports** contains notebooks with partial results and analysis, meant to be discussed with advisors.
-2. The directory **sandbox** contains experiments and tests that were performed during the development of the thesis. 
+1. *reports/*: Notebooks with partial results, UMAP/HDBSCAN evaluations, and visual analysis meant to be discussed with advisors.
+2. *sandbox/*: Experiments, parameter sweeps, and tests performed during development.
 
 ## Installation
 
-It is advisable to create first a virtual environment. After clone this repository, you can create a virtual environment with:
-
+It is advisable to create a virtual environment before installing dependencies:
 
 ```bash
-git clone https://github.com/paranal-sw/collaborations-2025-ufro-thesis.git
+git clone [https://github.com/PIbarraR/collaborations-2025-ufro-thesis.git](https://github.com/PIbarraR/collaborations-2025-ufro-thesis.git)
 cd collaborations-2025-ufro-thesis
 
 # Create and activate the virtual environment
 python -m venv venv
-source venv/bin/activate  # On Windows use `venv\Scripts\activate`
-```
+source venv/bin/activate  # On Windows use venv\Scripts\activate
 
-To install the necessary dependencies, run:
-
-```bash
+# Install dependencies
 python -m pip install -r requirements.txt
-```
-
-## License
-
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
